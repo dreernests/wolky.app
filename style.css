@@ -86,3 +86,68 @@ footer {
   color: var(--lilac);
 }
 footer a { margin-right: 1.25rem; }
+
+/* Share link: /get/ opens the right store on a phone */
+.get { text-align: center; max-width: 30rem; padding-top: 3.5rem; }
+.get-icon { width: 128px; height: 128px; border-radius: 28px; }
+.get h1 { font-size: 2.4rem; margin-top: 1.25rem; }
+.get-promises { color: var(--moon); font-weight: 600; margin-top: 1.25rem; }
+.stores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin: 2rem 0 0;
+}
+.store {
+  display: block;
+  padding: 0.9rem 1rem;
+  border-radius: 18px;
+  background: var(--cloud);
+  color: var(--night);
+  text-decoration: none;
+  line-height: 1.25;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.store small { display: block; font-size: 0.8rem; color: var(--raised); }
+.store strong { display: block; font-size: 1.25rem; }
+.store:hover { background: #ffffff; transform: translateY(-2px); }
+.qr {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 2rem 0 0;
+  padding: 1.25rem;
+  border-radius: 24px;
+  background: var(--raised);
+  text-align: left;
+}
+.qr svg {
+  width: 112px;
+  height: 112px;
+  flex: none;
+  padding: 10px;
+  border-radius: 14px;
+  background: var(--cloud);
+}
+.qr p { margin: 0; color: var(--cloud); }
+.get-more { margin-top: 2rem; font-size: 0.95rem; }
+
+/* While a phone is being sent to its store */
+.get-opening { display: none; color: var(--lilac); margin-top: 2rem; }
+.opening .get-opening { display: flex; align-items: center; justify-content: center; gap: 0.6rem; }
+.opening .qr, .opening .get-more { display: none; }
+.for-ios, .for-android { display: none; }
+.ios .for-ios, .android .for-android { display: inline; }
+.spinner {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid var(--raised);
+  border-top-color: var(--moon);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (max-width: 26rem) {
+  .stores { grid-template-columns: 1fr; }
+  .qr { display: none; }
+}
