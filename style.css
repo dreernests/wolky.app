@@ -157,3 +157,8 @@ footer a { margin-right: 1.25rem; }
 .faq h2 { text-align: center; font-size: 1.5rem; }
 .faq h3 { font-size: 1.05rem; margin: 1.75rem 0 0.35rem; }
 .faq p { color: var(--cloud); opacity: 0.9; }
+
+/* The owner's story on a product page */
+.story { text-align: left; max-width: 34rem; margin: 3rem auto 0; }
+.story h2 { text-align: center; font-size: 1.5rem; }
+.story .signature { color: var(--lilac); font-style: italic; }
