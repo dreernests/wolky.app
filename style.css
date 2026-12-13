@@ -151,3 +151,9 @@ footer a { margin-right: 1.25rem; }
   .stores { grid-template-columns: 1fr; }
   .qr { display: none; }
 }
+
+/* Questions on a product page */
+.faq { text-align: left; max-width: 34rem; margin: 3rem auto 0; }
+.faq h2 { text-align: center; font-size: 1.5rem; }
+.faq h3 { font-size: 1.05rem; margin: 1.75rem 0 0.35rem; }
+.faq p { color: var(--cloud); opacity: 0.9; }
